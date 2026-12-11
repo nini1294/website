@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 
 # Ruby version
-ruby '3.4.8'
+ruby '3.4.13'
 
 gem 'roda'
 gem 'rake'
